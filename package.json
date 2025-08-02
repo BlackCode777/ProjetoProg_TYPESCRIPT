@@ -1,0 +1,54 @@
+{
+  "name": "projetoprog_typescript",
+  "version": "1.0.0",
+  "author": "Anderson Martins",
+  "description": "Este projeto foi pensado para o livro com Programação Orientada a Objetos com TypeScript e Node.js, de autoria de Anderson Martins.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "prebuild": "npm run clean",
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "watch": "tsc --watch",
+    "dev": "concurrently \"tsc --watch\" \"nodemon dist/arrays.js\"",
+    "dev:debug": "concurrently \"tsc --watch\" \"nodemon --inspect dist/arrays.js\"",
+    "debug": "node --inspect dist/arrays.js",
+    "start": "npm run build && node dist/arrays.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlackCode777/ProjetoProg_TYPESCRIPT.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "data-structures",
+    "oop",
+    "book-module"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BlackCode777/ProjetoProg_TYPESCRIPT/issues"
+  },
+  "homepage": "https://github.com/BlackCode777/ProjetoProg_TYPESCRIPT#readme",
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "typescript": "^5.9.2",
+    "rimraf": "^5.0.0",
+    "concurrently": "^8.0.0",
+    "eslint": "^8.32.0",
+    "@typescript-eslint/parser": "^6.6.0",
+    "@typescript-eslint/eslint-plugin": "^6.6.0",
+    "prettier": "^3.0.0"
+  }
+}

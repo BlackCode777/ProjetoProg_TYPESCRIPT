@@ -1,0 +1,42 @@
+# Node.js
+node_modules
+MaterialAdicional
+ds-book-module-00/dist
+# TypeScript
+*.tsbuildinfo
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# IDEs
+.vscode
+.idea
+*.sublime-workspace
+*.sublime-project
+# OS generated files
+.DS_Store
+Thumbs.db
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Coverage directory used by tools like istanbul
+coverage
+# Temporary files
+tmp
+temp
+# Build directories
+build
+out
+# Miscellaneous
+*.tgz
+*.zip
+*.tar.gz
+*.rar
+# Backup files
+*~
+*.bak
